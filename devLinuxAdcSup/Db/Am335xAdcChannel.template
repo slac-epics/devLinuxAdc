@@ -10,4 +10,6 @@ record(ai, "$(P)ADC$(D):CH$(C)") {
     field(SCAN, "I/O Intr")
     field(EGU, "$(EGU=V)")
     field(INP,  "@$(D),$(B),$(C),$(VR)")
+    info(autosaveFields, "EGU ROFF ASLO AOFF LINR ESLO EOFF EGUL EGUF SMOO PREC DESC")
+    info(autosaveFields_pass0, "LOLO LOW HIGH HIHI HSV LSV HHSV LLSV HYST AFTC HOPR LOPR ADEL MDEL")
 }
